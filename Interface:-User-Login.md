@@ -44,15 +44,15 @@
         <td>说明</td>
     </tr>
     <tr>
-        <td>{"datas":[],"message":"[Login Failure]","code":"0"}</td>
+        <td>{"code":"0","message":"[Login Failure]"}</td>
         <td>登录失败.</td>
     </tr>
     <tr>
-        <td> {"datas":[{"id":3,"username":"ca11","realname":"Cashier-1(KV209)","usertype":"CASHIER","status":true,"shop":{"id":1,"name":"Kelantan Outlet","code":"KV 209"}}],"message":"[Login Success]","code":"1"} </td>
-        <td>登录成功.</td>
-    </tr>
-    <tr>
-        <td>{"datas":[],"message":"[Login Error]","code":"-1"}</td>
+        <td>{"code":"-1","message":"[Login Failure]"}</td>
         <td>后台出错.</td>
     </tr>
-</table>
+    <tr>
+        <td> {"code":"1","message":"[Login Success]","datas":{"id":1,"username":"leo","password":"123","realname":"Leo","userType":"User","status":true,"createBy":"admin","modifiedBy":null,"createDate":1422115200000,"modifiedDate":null,"lastLoginDate":null}} </td>
+        <td>登录成功.</td>
+    </tr>
+   </table>
