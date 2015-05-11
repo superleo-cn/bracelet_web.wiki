@@ -68,7 +68,20 @@
     "modifiedBy":null,
     "createDate":1422115200000,
     "modifiedDate":null,
-    "lastLoginDate":null
+    "lastLoginDate":null,
+    "braceletList":[  
+      {  
+        "id":1,
+        "braceletId":"1234567",
+        "name":"Leo's Bracelet 123",
+        "type":"Platinum",
+        "status":true,
+        "createBy":"admin",
+        "modifiedBy":"2",
+        "createDate":1422115200000,
+        "modifiedDate":1427015309000
+      }
+    ]
   }
 }
 </pre>
