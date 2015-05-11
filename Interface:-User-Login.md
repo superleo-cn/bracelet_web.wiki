@@ -52,7 +52,27 @@
         <td>后台出错.</td>
     </tr>
     <tr>
-        <td> {"code":"1","message":"[Login Success]","datas":{"id":1,"username":"leo","password":"123","realname":"Leo","userType":"User","status":true,"createBy":"admin","modifiedBy":null,"createDate":1422115200000,"modifiedDate":null,"lastLoginDate":null}} </td>
+        <td> 
+<pre>
+{  
+  "code":"1",
+  "message":"[Login Success]",
+  "datas":{  
+    "id":1,
+    "username":"leo",
+    "password":"123",
+    "realname":"Leo",
+    "userType":"User",
+    "status":true,
+    "createBy":"admin",
+    "modifiedBy":null,
+    "createDate":1422115200000,
+    "modifiedDate":null,
+    "lastLoginDate":null
+  }
+}
+</pre>
+        </td>
         <td>登录成功.</td>
     </tr>
    </table>
