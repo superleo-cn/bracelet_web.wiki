@@ -1,1 +1,60 @@
-dssd
+<table>
+    <tr>
+        <td colspan="2">手环数据接口 - /api/findRealtimeList/:braceletId/:date - POST</td>
+    </tr>
+    <tr>
+        <td colspan="2">通过手环ID获取实时的健康信息</td>
+    </tr>
+    <tr>
+        <td colspan="2">输入参数</td>
+    </tr>
+    <tr>
+        <td>参数</td>
+        <td>说明</td>
+    </tr>
+    <tr>
+        <td>braceletId</td>
+        <td>提交的手环ID.</td>
+    </tr>
+    <tr>
+        <td>date</td>
+        <td>提交的日期，格式为 yyyyMMddHHmmss </td>
+    </tr>
+    <tr>
+        <td colspan="2">输出参数</td>
+    </tr>
+    <tr>
+        <td>返回示例代码</td>
+        <td>说明</td>
+    </tr>
+    <tr>
+        <td>{"code":"1","datas":null}</td>
+        <td>无数据.</td>
+    </tr>
+    <tr>
+        <td>{"code":"-1","datas":null}</td>
+        <td>后台出错.</td>
+    </tr>
+    <tr>
+        <td> 
+<pre>
+{  
+  "code":"1",
+  "datas":{  
+    "id":74,
+    "motionState":1,
+    "pulseState":60,
+    "temperature":38.5,
+    "sbp":60,
+    "dbp":150,
+    "warning":1,
+    "archive":0,
+    "braceletId":"1234567",
+    "createDate":1431358885000
+  }
+}
+</pre>
+        </td>
+        <td>数据获取成功.</td>
+    </tr>
+   </table>
