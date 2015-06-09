@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td colspan="2">手环数据接口 - /api/findLatest - POST</td>
+        <td colspan="2">手环数据接口 - /api/findLatest/:braceletId - POST</td>
     </tr>
     <tr>
         <td colspan="2">通过手环ID获取最近的健康信息</td>
