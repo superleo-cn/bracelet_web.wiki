@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td colspan="2">用户登录接口 - /api/userRegister - POST</td>
+        <td colspan="2">用户注册接口 - /api/userRegister - POST</td>
     </tr>
     <tr>
         <td colspan="2">输入参数</td>
@@ -30,7 +30,7 @@
     </tr>
     <tr>
         <td>{"code":"0","message":"The Username is exist, please input a new one."}</td>
-        <td>登录失败.</td>
+        <td>注册失败.</td>
     </tr>
     <tr>
         <td>{"code":"-1","message":"Register User Error Happened."}</td>
@@ -38,6 +38,6 @@
     </tr>
     <tr>
         <td>{"code":"1","message":"Register User Successfully."}</td>
-        <td>后台出错.</td>
+        <td>注册成功.</td>
     </tr>
    </table>
