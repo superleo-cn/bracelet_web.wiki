@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td colspan="2">用户登录接口 - /api/userRegister - POST</td>
+        <td colspan="2">用户更新接口 - /api/updateProfile - POST</td>
     </tr>
     <tr>
         <td colspan="2">输入参数</td>
@@ -14,12 +14,20 @@
         <td>提交的用户名.</td>
     </tr>
     <tr>
-        <td>password</td>
-        <td>提交的用户密码.</td>
+        <td>gender</td>
+        <td>提交的用户性别.</td>
     </tr>
     <tr>
-        <td>realname</td>
-        <td>提交的用户姓名.</td>
+        <td>age</td>
+        <td>提交的用户年龄.</td>
+    </tr>
+    <tr>
+        <td>height(cm)</td>
+        <td>提交的用户的身高.</td>
+    </tr>
+    <tr>
+        <td>weight(kg)</td>
+        <td>提交的用户的体重.</td>
     </tr>
     <tr>
         <td colspan="2">输出参数</td>
@@ -29,15 +37,15 @@
         <td>说明</td>
     </tr>
     <tr>
-        <td>{"code":"0","message":"The Username is exist, please input a new one."}</td>
-        <td>登录失败.</td>
+        <td>{"code":"0","message":"The user doesn't exist."}</td>
+        <td>更新失败.</td>
     </tr>
     <tr>
-        <td>{"code":"-1","message":"Register User Error Happened."}</td>
+        <td>{"code":"-1","message":"updateProfile User Error Happened."}</td>
         <td>后台出错.</td>
     </tr>
     <tr>
-        <td>{"code":"1","message":"Register User Successfully."}</td>
-        <td>后台出错.</td>
+        <td>{"code":"1","message":"Update successfully."}</td>
+        <td>更新成功.</td>
     </tr>
    </table>
