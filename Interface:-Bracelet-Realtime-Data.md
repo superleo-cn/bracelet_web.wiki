@@ -1,9 +1,9 @@
 <table>
     <tr>
-        <td colspan="2">手环数据接口 - /api/findRealtimeList/:braceletId/:date - POST</td>
+        <td colspan="2">手环数据接口 - /api/findRealtimeList/:braceletId/:date/:first - POST</td>
     </tr>
     <tr>
-        <td colspan="2">通过手环ID获取实时的健康信息</td>
+        <td colspan="2">通过手环ID获取实时的健康信息, 如果是第一次访问，返回最近的24条信息，否则返回最近的1条信息。</td>
     </tr>
     <tr>
         <td colspan="2">输入参数</td>
@@ -19,6 +19,10 @@
     <tr>
         <td>date</td>
         <td>提交的日期，格式为 yyyyMMddHHmmss </td>
+    </tr>
+    <tr>
+        <td>first</td>
+        <td>是否为第一次访问，值为(true or false) </td>
     </tr>
     <tr>
         <td colspan="2">输出参数</td>
