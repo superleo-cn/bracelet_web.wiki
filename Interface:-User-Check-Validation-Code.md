@@ -18,10 +18,6 @@
         <td>手机验证码.</td>
     </tr>
     <tr>
-        <td>passCode</td>
-        <td>手环的出厂ID</td>
-    </tr>
-    <tr>
         <td colspan="2">输出参数</td>
     </tr>
     <tr>
