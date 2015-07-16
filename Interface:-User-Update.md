@@ -14,6 +14,10 @@
         <td>提交的用户名.</td>
     </tr>
     <tr>
+        <td>realname</td>
+        <td>用户名昵称.</td>
+    </tr>
+    <tr>
         <td>gender</td>
         <td>提交的用户性别.</td>
     </tr>
