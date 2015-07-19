@@ -1,0 +1,102 @@
+<table>
+    <tr>
+        <td colspan="2">手环数据接口 - /api/findHistoryList/:braceletId/:type/:date - POST</td>
+    </tr>
+    <tr>
+        <td colspan="2">通过手环ID获取1天，1周或者1个月之内的数据。</td>
+    </tr>
+    <tr>
+        <td colspan="2">输入参数</td>
+    </tr>
+    <tr>
+        <td>参数</td>
+        <td>说明</td>
+    </tr>
+    <tr>
+        <td>braceletId</td>
+        <td>提交的手环ID.</td>
+    </tr>
+    <tr>
+        <td>date</td>
+        <td>提交的日期，格式为 yyyyMMdd </td>
+    </tr>
+    <tr>
+        <td>type</td>
+        <td>类型(day, week, month) </td>
+    </tr>
+    <tr>
+        <td colspan="2">输出参数</td>
+    </tr>
+    <tr>
+        <td>返回示例代码</td>
+        <td>说明</td>
+    </tr>
+    <tr>
+        <td>{"code":"1","datas":null}</td>
+        <td>无数据.</td>
+    </tr>
+    <tr>
+        <td>{"code":"-1","datas":null}</td>
+        <td>后台出错.</td>
+    </tr>
+    <tr>
+        <td> 
+<pre>
+{
+    "code":"1",
+    "datas":[
+        {
+            "id":60,
+            "motionState":1,
+            "pulseState":62,
+            "temperature":36.5,
+            "sbp":79,
+            "dbp":130,
+            "warning":0,
+            "archive":0,
+            "braceletId":"1234567",
+            "createDate":1433861550000
+        },
+        {
+            "id":73,
+            "motionState":1,
+            "pulseState":60,
+            "temperature":38.5,
+            "sbp":80,
+            "dbp":160,
+            "warning":1,
+            "archive":0,
+            "braceletId":"1234567",
+            "createDate":1433861550000
+        },
+        {
+            "id":72,
+            "motionState":1,
+            "pulseState":60,
+            "temperature":38.5,
+            "sbp":60,
+            "dbp":112,
+            "warning":1,
+            "archive":0,
+            "braceletId":"1234567",
+            "createDate":1433861550000
+        },
+        {
+            "id":71,
+            "motionState":0,
+            "pulseState":60,
+            "temperature":38.0,
+            "sbp":80,
+            "dbp":140,
+            "warning":0,
+            "archive":0,
+            "braceletId":"1234567",
+            "createDate":1433861550000
+        }
+    ]
+}
+</pre>
+        </td>
+        <td>数据获取成功.</td>
+    </tr>
+   </table>
