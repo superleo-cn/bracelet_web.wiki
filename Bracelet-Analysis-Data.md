@@ -3,7 +3,7 @@
         <td colspan="2">手环数据接口 - /api/findAnalysisData/:braceletId/:type/:date - POST</td>
     </tr>
     <tr>
-        <td colspan="2">通过手环ID获取最近7天的健康信息，一共七组数据，每组数据包括最高，最低和平均值</td>
+        <td colspan="2">通过手环ID获取最近1天后者1周或者1个月的健康信息。每组数据包括最高，最低和平均值</td>
     </tr>
     <tr>
         <td colspan="2">输入参数</td>
