@@ -19,15 +19,15 @@
     </tr>
     <tr>
         <td>birthday</td>
-        <td>提交的生日.</td>
+        <td>提交的生日.(dd/MM/yyyy)</td>
     </tr>
     <tr>
         <td>weight</td>
-        <td>提交的体重</td>
+        <td>提交的体重(kg)</td>
     </tr>
     <tr>
         <td>height</td>
-        <td>提交的身高</td>
+        <td>提交的身高(cm)</td>
     </tr>
     <tr>
         <td>passCode</td>
