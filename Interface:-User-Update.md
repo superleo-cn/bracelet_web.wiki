@@ -22,8 +22,8 @@
         <td>提交的用户性别.</td>
     </tr>
     <tr>
-        <td>age</td>
-        <td>提交的用户年龄.</td>
+        <td>birthday</td>
+        <td>提交的用户生日.</td>
     </tr>
     <tr>
         <td>height(cm)</td>
