@@ -19,19 +19,19 @@
     </tr>
     <tr>
         <td>gender</td>
-        <td>提交的用户性别.</td>
+        <td>提交的用户性别.(F:女性; M:男性)</td>
     </tr>
     <tr>
         <td>birthday</td>
         <td>提交的用户生日.</td>
     </tr>
     <tr>
-        <td>height(cm)</td>
-        <td>提交的用户的身高.</td>
+        <td>height</td>
+        <td>提交的用户的身高. 单位(cm)</td>
     </tr>
     <tr>
-        <td>weight(kg)</td>
-        <td>提交的用户的体重.</td>
+        <td>weight</td>
+        <td>提交的用户的体重.单位(kg)</td>
     </tr>
     <tr>
         <td colspan="2">输出参数</td>
