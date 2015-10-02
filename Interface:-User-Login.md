@@ -64,6 +64,7 @@
     "realname":"Leo",
     "height":"180",
     "weight":"120",
+    "gender":"F",
     "birthday":"27/11/1988",
     "userType":"User",
     "status":true,
