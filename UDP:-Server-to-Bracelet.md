@@ -32,4 +32,4 @@
         <td>error</td>
         <td>发送失败</td>
     </tr>
-   </table>
+</table>
